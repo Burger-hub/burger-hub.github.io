@@ -24,13 +24,13 @@ author_profile: true
       <span class="publication-number">[{{ forloop.rindex }}]</span>
       {{ paper.title | escape }}
       {% if paper.doi %}
-      <span class="publication-links">[<a href="https://doi.org/{{ paper.doi | escape }}" aria-label="Publication: {{ paper.title | escape }}">Publication</a>]</span>
+      <span class="publication-links">[<a href="https://doi.org/{{ paper.doi | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Publication: {{ paper.title | escape }}">Publication</a>]</span>
       {% endif %}
       {% if paper.pdf %}
-      <span class="publication-links">[<a href="{{ paper.pdf | relative_url }}" aria-label="Archived PDF: {{ paper.title | escape }}">PDF</a>]</span>
+      <span class="publication-links">[<a href="{{ paper.pdf | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Archived PDF: {{ paper.title | escape }}">PDF</a>]</span>
       {% endif %}
       {% if paper.code %}
-      <span class="publication-links">[<a href="{{ paper.code | escape }}" aria-label="Code: {{ paper.title | escape }}">Code</a>]</span>
+      <span class="publication-links">[<a href="{{ paper.code | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Code: {{ paper.title | escape }}">Code</a>]</span>
       {% endif %}
     </h2>
     <ul class="publication-details">
@@ -42,7 +42,7 @@ author_profile: true
     </ul>
     {% if paper.image %}
     <figure class="publication-overview">
-      <a href="{{ paper.image | relative_url }}?v={{ site.time | date: '%s' }}" aria-label="Full-size overview: {{ paper.title | escape }}">
+      <a href="{{ paper.image | relative_url }}?v={{ site.time | date: '%s' }}" target="_blank" rel="noopener noreferrer" aria-label="Full-size overview: {{ paper.title | escape }}">
         <img class="publication-image" src="{{ paper.image | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ paper.image_alt | default: paper.title | escape }}" width="{{ paper.image_width }}" height="{{ paper.image_height }}" loading="lazy">
       </a>
     </figure>

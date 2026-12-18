@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am **Bo Yang (杨博)**. I am currently a Ph.D. student at the **School of Biomedical Engineering, Tsinghua University (THU)**, under the supervision of [Prof. Zhou Li](https://bme.tsinghua.edu.cn/en/info/1073/1136.htm). I received both my bachelor's and master's degrees from the Department of Mechanical Engineering at Tsinghua University, where I conducted my master's research under the supervision of [Prof. Jia Cheng](https://me.tsinghua.edu.cn/en/info/1263/2044.htm).
+Hi, I am **Bo Yang (杨博)**. I am currently a Ph.D. student at the **School of Biomedical Engineering, Tsinghua University (THU)**, under the supervision of [Prof. Zhou Li](https://bme.tsinghua.edu.cn/en/info/1073/1136.htm){:target="_blank" rel="noopener noreferrer"}. I received both my bachelor's and master's degrees from the Department of Mechanical Engineering at Tsinghua University, where I conducted my master's research under the supervision of [Prof. Jia Cheng](https://me.tsinghua.edu.cn/en/info/1263/2044.htm){:target="_blank" rel="noopener noreferrer"}.
 
 My research focuses on **wearable sensing, intelligent motion understanding, and human–machine interaction**, as well as their applications in rehabilitation and healthcare. By integrating flexible sensing technologies, multimodal signal processing, and machine learning, I aim to develop intelligent systems that can reliably sense and interpret human motion while enabling natural and intuitive human–machine interaction.
 
