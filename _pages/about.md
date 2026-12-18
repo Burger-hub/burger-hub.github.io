@@ -23,11 +23,7 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
   <ul>
     {% for item in site.data.news %}
     <li>
-      {% if item.month %}
-      <time datetime="{{ item.month }}">{{ item.month | replace: '-', '.' }}</time>
-      {% else %}
-      <strong>{{ item.label | escape }}</strong>
-      {% endif %}
+      <time datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
       <div>{{ item.text | markdownify | replace: '<a href=', '<a target="_blank" rel="noopener noreferrer" href=' }}</div>
     </li>
     {% endfor %}
@@ -42,6 +38,7 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
 
 ## Honors & Awards
 
+- **2026.12** — Outstanding Poster Presentation, Third Graduate Academic Forum, School of Biomedical Engineering, Tsinghua University (优秀海报展示)
 - <span class="honor-entry"><span class="honor-date"><strong>2026.10</strong> —</span> <span class="honor-description">Selected for the 2026 CAST Young Science and Technology Talent Development Program (Doctoral Student Track)<span class="honor-translation">(2026年中国科协青年科技人才培育工程博士生专项计划)</span></span></span>
 - **2026.08** — Future Scholar Scholarship, Tsinghua University (未来学者奖学金)
 - **2026.07** — Merit Student, Tsinghua University (清华大学三好学生)

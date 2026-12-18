@@ -1,41 +1,40 @@
-# Add new entries at the top. Use a quoted YYYY-MM month and Markdown for text.
-- month: "2026-12"
+# Add entries newest first. Use YYYY-MM or YYYY-MM-DD in quotes and Markdown for text.
+- date: "2026-12-09"
   text: >-
     *IEEE Internet of Things Journal* accepted our paper on [ContiSign-Glove](https://doi.org/10.1109/JIOT.2026.3763581), a wearable system that converts continuous signing into text.
 
-- month: "2026-10"
+- date: "2026-12-04"
+  text: >-
+    I received the **Outstanding Poster Presentation** award at the Third Graduate Academic Forum of Tsinghua University's School of Biomedical Engineering.
+
+- date: "2026-10"
   text: >-
     I was selected for the doctoral track of the **CAST Young Science and Technology Talent Development Program**.
 
-- month: "2026-08"
+- date: "2026-08"
   text: >-
     I began my Ph.D. in Biomedical Engineering at Tsinghua University and received the **Future Scholar Scholarship**.
 
-- month: "2026-07"
+- date: "2026-07"
   text: >-
     Tsinghua University named me a **Merit Student**.
 
-- month: "2026-06"
+- date: "2026-06-09"
   text: >-
     *Advanced Functional Materials* accepted our paper on [bidirectional haptic feedback for prosthetic hands](https://doi.org/10.1002/adfm.76572).
 
-- month: "2026-06"
+- date: "2026-06"
   text: >-
     I received Tsinghua University's **Outstanding Master's Thesis** award and Outstanding Graduate honors from both Tsinghua University and Beijing.
 
-- month: "2025-12"
+- date: "2025-12"
   text: >-
     I received the **Comprehensive Excellence Scholarship (First Class)** at Tsinghua University.
 
-- month: "2024-12"
+- date: "2024-12-29"
   text: >-
     *Nano Energy* accepted our paper on a [wearable ring for visual and tactile rehabilitation](https://doi.org/10.1016/j.nanoen.2024.110638).
 
-- month: "2024-11"
+- date: "2024-11-22"
   text: >-
     *Advanced Science* published our paper on a [triboelectric–inertial sensing glove](https://doi.org/10.1002/advs.202408689) for human–machine interaction.
-
-# Keep undated activities after the dated entries.
-- label: "Forum"
-  text: >-
-    I attended the **Doctoral Forum on Biomedical Engineering**.
