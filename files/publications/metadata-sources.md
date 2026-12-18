@@ -1,8 +1,9 @@
 # Publication bibliography sources
 
-The complete bibliography contains the eight published articles supplied from
-Bo Yang's Google Scholar profile on 2026-10-23. EdgeLLM-Glove remains a selected
-work and is excluded from the published bibliography.
+The bibliography includes the eight articles supplied from Bo Yang's Google
+Scholar profile on 2026-10-23 and the published version of ContiSign-Glove.
+The title, author order, journal and year match the
+[Crossref record](https://api.crossref.org/works/10.1109/JIOT.2026.3763581).
 
 All records are maintained in `_data/publications.yml`. `selected: true` enables
 the detailed entry; `type: Journal article` enables the published citation.
@@ -15,6 +16,7 @@ not a claim about the first online publication date.
 
 | Article | Publisher record | Bibliographic details |
 | --- | --- | --- |
+| ContiSign-Glove | [IEEE Xplore](https://ieeexplore.ieee.org/document/11845613/) | IEEE Internet of Things Journal, 2026 |
 | Crack sensor | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S1385894726082446) | Chemical Engineering Journal, vol. 547, Art. no. 180782, 2026 |
 | Edge-AI ultrasound | [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2666998626001997) | Device, Art. no. 101247, 2026; volume and issue omitted because not confirmed |
 | Bidirectional haptic feedback | [Wiley](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.76572) | Advanced Functional Materials, vol. 36, no. 55, Art. no. e76572, 2026 |

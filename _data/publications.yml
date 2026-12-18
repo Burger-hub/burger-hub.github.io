@@ -1,6 +1,6 @@
 # One record per work; selected controls the detailed representative-work section.
 # Published bibliography metadata checked against the supplied Scholar list and publisher records.
-- title: "EdgeLLM-Glove: A Decoupled Perception–Cognition Framework for Continuous Sign-to-Text Interaction via Wearable Sensing"
+- title: "ContiSign-Glove: Continuous Sign Language Decoding with Adaptive Segmentation and Local Sentence Reconstruction"
   authors:
     - "Bo Yang"
     - "Wenhua Bai"
@@ -11,11 +11,15 @@
     - "Linhong Ji"
     - "Zhou Li"
     - "Jia Cheng"
-  status: "Under review"
+  venue: "IEEE Internet of Things Journal"
+  display_date: "2026"
+  type: "Journal article"
+  doi: "10.1109/JIOT.2026.3763581"
   selected: true
-  type: "Manuscript"
+  year: 2026
+  sort_key: 202604
   corresponding_authors: ["Zhou Li", "Jia Cheng"]
-  description: "This work presents EdgeLLM-Glove, a wearable sign-to-text system based on a decoupled perception–cognition architecture. By integrating adaptive segmentation, lightweight gloss recognition, and local language reconstruction, the system enables real-time decoding and text conversion of continuous sign language signals without cloud processing, as demonstrated in end-to-end evaluations."
+  description: "This work presents ContiSign-Glove, a wearable sign-to-text system based on a decoupled perception–cognition architecture. By integrating adaptive segmentation, lightweight gloss recognition, and local language reconstruction, the system enables real-time decoding and text conversion of continuous sign language signals without cloud processing, as demonstrated in end-to-end evaluations."
 
 - title: "Bidirectional Haptic Feedback for Prostheses via Flexible Sensing and Transcutaneous Electrical Stimulation"
   authors:
