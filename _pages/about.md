@@ -17,6 +17,23 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
 2. **Intelligent Motion Understanding**
 3. **Human–Machine Interaction and Haptic Feedback**
 
+## News
+
+<div class="academic-news" role="region" aria-labelledby="news" tabindex="0">
+  <ul>
+    {% for item in site.data.news %}
+    <li>
+      {% if item.month %}
+      <time datetime="{{ item.month }}">{{ item.month | replace: '-', '.' }}</time>
+      {% else %}
+      <strong>{{ item.label | escape }}</strong>
+      {% endif %}
+      <div>{{ item.text | markdownify | replace: '<a href=', '<a target="_blank" rel="noopener noreferrer" href=' }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
 ## Education
 
 - **2026.08 – Present:** Ph.D. Student in Biomedical Engineering, Tsinghua University

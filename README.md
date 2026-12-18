@@ -11,6 +11,7 @@ make changes, then choose **Commit changes** on the master branch.
 | --- | --- |
 | Name, title, affiliation, email, photo and profile links | `_config.yml` |
 | Biography, research interests, education and honors | `_pages/about.md` |
+| Homepage news, newest first | `_data/news.yml` |
 | Navigation links | `_data/navigation.yml` |
 | Publication entries and selection | `_data/publications.yml` |
 | Photos and figures | `images/` |

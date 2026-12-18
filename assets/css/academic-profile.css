@@ -151,6 +151,44 @@ html[data-theme="dark"] .archive .publication-title {
   margin-top: 2rem;
 }
 
+.academic-news {
+  max-height: min(15em, 45vh);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-right: 0.75em;
+}
+
+.academic-news:focus-visible {
+  outline: 2px solid var(--global-link-color);
+  outline-offset: 3px;
+}
+
+.academic-news ul,
+.academic-news p {
+  margin: 0;
+  padding: 0;
+}
+
+.academic-news li {
+  display: grid;
+  grid-template-columns: 4.5em minmax(0, 1fr);
+  column-gap: 0.65em;
+  margin: 0;
+  padding: 0.55em 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.academic-news li + li {
+  border-top: 1px solid var(--global-border-color);
+}
+
+.academic-news time {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 .honor-entry {
   display: flex;
   align-items: baseline;
@@ -171,6 +209,11 @@ html[data-theme="dark"] .archive .publication-title {
 }
 
 @media (max-width: 600px) {
+  .academic-news li {
+    grid-template-columns: 1fr;
+    row-gap: 0.15em;
+  }
+
   .publication-entry {
     margin-bottom: 1.25rem;
     padding-bottom: 0.9rem;
