@@ -53,7 +53,7 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
       <tr>
         <td><time datetime="{{ award.month }}">{{ award.month | replace: '-', '.' }}</time></td>
         <th scope="row">
-          <strong>{{ award.name | escape }}</strong>{% if award.details %}, {{ award.details | escape }}{% endif %}
+          {% if award.prefix %}{{ award.prefix | escape }} {% endif %}<strong>{{ award.name | escape }}</strong>{% if award.details %}, {{ award.details | escape }}{% endif %}
           <span class="honor-translation" lang="zh-CN">{{ award.name_zh | escape }}</span>
         </th>
         {% if certificates.size > 0 %}
