@@ -19,7 +19,7 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
 
 ## News
 
-<div class="academic-news" role="region" aria-labelledby="news" tabindex="0">
+<div class="academic-news academic-panel" role="region" aria-labelledby="news" tabindex="0">
   <ul>
     {% for item in site.data.news %}
     <li>
@@ -38,11 +38,34 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
 
 ## Honors & Awards
 
-- **2026.12** — Outstanding Poster Presentation, Third Graduate Academic Forum, School of Biomedical Engineering, Tsinghua University (优秀海报展示)
-- <span class="honor-entry"><span class="honor-date"><strong>2026.10</strong> —</span> <span class="honor-description">Selected for the 2026 CAST Young Science and Technology Talent Development Program (Doctoral Student Track)<span class="honor-translation">(2026年中国科协青年科技人才培育工程博士生专项计划)</span></span></span>
-- **2026.08** — Future Scholar Scholarship, Tsinghua University (未来学者奖学金)
-- **2026.07** — Merit Student, Tsinghua University (清华大学三好学生)
-- **2026.06** — Outstanding Master's Thesis, Tsinghua University (优秀硕士学位论文)
-- **2026.06** — Outstanding Graduate of Beijing (北京市优秀毕业生)
-- **2026.06** — Outstanding Graduate, Tsinghua University (清华大学优秀毕业生)
-- **2025.12** — Comprehensive Excellence Scholarship (First Class), Tsinghua University (综合优秀一等奖学金)
+<div class="academic-panel honors-panel">
+  {% assign certificates = site.data.honors | map: "certificate" | compact | join: "" | strip %}
+  <table class="honors-table" aria-label="Honors and awards">
+    <thead>
+      <tr>
+        <th scope="col">Date</th>
+        <th scope="col">Honor or award</th>
+        {% if certificates.size > 0 %}<th scope="col" class="honor-link">Certificate</th>{% endif %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for award in site.data.honors %}
+      <tr>
+        <td><time datetime="{{ award.month }}">{{ award.month | replace: '-', '.' }}</time></td>
+        <th scope="row">
+          <strong>{{ award.name | escape }}</strong>{% if award.details %}, {{ award.details | escape }}{% endif %}
+          <span class="honor-translation" lang="zh-CN">{{ award.name_zh | escape }}</span>
+        </th>
+        {% if certificates.size > 0 %}
+        <td class="honor-link">
+          {% assign certificate = award.certificate | strip %}
+          {% if certificate.size > 0 %}
+          <a href="{{ certificate | relative_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Certificate for {{ award.name | escape }}">Certificate</a>
+          {% endif %}
+        </td>
+        {% endif %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

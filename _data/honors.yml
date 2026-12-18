@@ -1,0 +1,38 @@
+# Optional per award: certificate: "/files/certificates/award.pdf" or a public HTTPS URL.
+- month: "2026-12"
+  name: "Outstanding Poster Presentation"
+  details: "Third Graduate Academic Forum, School of Biomedical Engineering, Tsinghua University"
+  name_zh: "优秀海报展示"
+
+- month: "2026-10"
+  name: "Selected for the 2026 CAST Young Science and Technology Talent Development Program (Doctoral Student Track)"
+  name_zh: "2026年中国科协青年科技人才培育工程博士生专项计划"
+
+- month: "2026-08"
+  name: "Future Scholar Scholarship"
+  details: "Tsinghua University"
+  name_zh: "未来学者奖学金"
+
+- month: "2026-07"
+  name: "Merit Student"
+  details: "Tsinghua University"
+  name_zh: "清华大学三好学生"
+
+- month: "2026-06"
+  name: "Outstanding Master's Thesis"
+  details: "Tsinghua University"
+  name_zh: "优秀硕士学位论文"
+
+- month: "2026-06"
+  name: "Outstanding Graduate of Beijing"
+  name_zh: "北京市优秀毕业生"
+
+- month: "2026-06"
+  name: "Outstanding Graduate"
+  details: "Tsinghua University"
+  name_zh: "清华大学优秀毕业生"
+
+- month: "2025-12"
+  name: "Comprehensive Excellence Scholarship (First Class)"
+  details: "Tsinghua University"
+  name_zh: "综合优秀一等奖学金"

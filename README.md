@@ -10,8 +10,9 @@ make changes, then choose **Commit changes** on the master branch.
 | Information | File |
 | --- | --- |
 | Name, title, affiliation, email, photo and profile links | `_config.yml` |
-| Biography, research interests, education and honors | `_pages/about.md` |
+| Biography, research interests and education | `_pages/about.md` |
 | Homepage news, newest first | `_data/news.yml` |
+| Honors and optional certificate links | `_data/honors.yml` |
 | Navigation links | `_data/navigation.yml` |
 | Publication entries and selection | `_data/publications.yml` |
 | Photos and figures | `images/` |
@@ -40,6 +41,13 @@ url: https://burger-hub.github.io
 baseurl: ""
 repository: Burger-hub/burger-hub.github.io
 ```
+
+### Link a certificate
+
+In `_data/honors.yml`, add `certificate: "/files/certificates/award.pdf"`
+below the matching award's `name_zh`, using the actual public file path or
+an HTTPS URL. Omit this field for awards without a public certificate.
+The rightmost column appears when at least one award has a link.
 
 ### Add a publication
 

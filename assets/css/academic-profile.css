@@ -151,11 +151,18 @@ html[data-theme="dark"] .archive .publication-title {
   margin-top: 2rem;
 }
 
+.academic-panel {
+  --panel-rule: color-mix(in srgb, currentColor 15%, transparent);
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: 0.55em;
+  overflow: hidden;
+}
+
 .academic-news {
   max-height: min(15em, 45vh);
   overflow-y: auto;
   scrollbar-gutter: stable;
-  padding-right: 0.75em;
+  padding: 0.2em 1em;
 }
 
 .academic-news:focus-visible {
@@ -179,39 +186,107 @@ html[data-theme="dark"] .archive .publication-title {
   overflow-wrap: anywhere;
 }
 
-.academic-news li + li {
-  border-top: 1px solid var(--global-border-color);
+.academic-news li + li,
+.honors-table tbody tr {
+  border-top: 1px solid var(--panel-rule, var(--global-border-color));
 }
 
-.academic-news time {
+.academic-panel time {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-.honor-entry {
-  display: flex;
-  align-items: baseline;
-  gap: 0.3em;
+.honors-table {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.5;
 }
 
-.honor-date {
-  flex-shrink: 0;
+.honors-table,
+.honors-table thead,
+.honors-table th,
+.honors-table td {
+  border: 0;
+}
+
+.honors-table thead {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  font-size: 0.9em;
+}
+
+.honors-table th,
+.honors-table td {
+  padding: 0.7em 1rem;
+  vertical-align: top;
+}
+
+.honors-table tr > :first-child {
+  width: 1%;
   white-space: nowrap;
 }
 
-.honor-description {
-  min-width: 0;
+.honors-table th[scope="row"] {
+  font-weight: normal;
+  overflow-wrap: anywhere;
+}
+
+.honors-table .honor-link {
+  width: 1%;
+  text-align: right;
+  vertical-align: middle;
 }
 
 .honor-translation {
   display: block;
+  margin-top: 0.2em;
+  font-size: 0.9em;
+  color: color-mix(in srgb, currentColor 82%, transparent);
 }
 
 @media (max-width: 600px) {
   .academic-news li {
     grid-template-columns: 1fr;
     row-gap: 0.15em;
+  }
+
+  .honors-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .honors-table tbody {
+    display: block;
+  }
+
+  .honors-table tbody tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.2em 0.5em;
+    padding: 0.75em 1em;
+  }
+
+  .honors-table tbody tr:first-child {
+    border-top: 0;
+  }
+
+  .honors-table tbody tr > :is(td, th) {
+    width: auto;
+    padding: 0;
+  }
+
+  .honors-table th[scope="row"] {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .honors-table .honor-link {
+    width: auto;
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .publication-entry {
