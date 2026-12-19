@@ -74,7 +74,7 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
 
 ### Youth Editorial Board Member
 
-- [*Science & Technology Review*](https://castjournals.cast.org.cn/joweb/kjdb/CN/home){:target="_blank" rel="noopener noreferrer"} <span lang="zh-CN">（《科技导报》青年编委）</span>
+- [*Science & Technology Review*](https://castjournals.cast.org.cn/joweb/kjdb/CN/home){:target="_blank" rel="noopener noreferrer"} <span lang="zh-CN">（《科技导报》）</span>
 
 ### Journal Reviewer
 
