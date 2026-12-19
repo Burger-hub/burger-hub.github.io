@@ -22,4 +22,12 @@
 <div class="page__footer-copyright">
   &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" target="_blank" rel="nofollow noopener noreferrer">Jekyll</a> &amp; <a target="_blank" rel="noopener noreferrer" href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" target="_blank" rel="nofollow noopener noreferrer">Minimal Mistakes</a>.<br />
   Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a>
+  {% if jekyll.environment == "production" %}
+  <span class="site-stats" hidden>
+    <span title="Total page views across this site">PV <strong id="site-pv"></strong></span>
+    <span aria-hidden="true"> · </span>
+    <span title="Cumulative visitors across this site, counted once per day">UV <strong id="site-uv"></strong></span>
+  </span>
+  <script defer src="{{ '/assets/js/site-stats.js' | relative_url }}"></script>
+  {% endif %}
 </div>

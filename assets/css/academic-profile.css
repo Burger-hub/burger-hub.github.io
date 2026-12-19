@@ -120,6 +120,19 @@
   background: #fff;
 }
 
+.site-stats {
+  margin-left: 0.75em;
+  padding-left: 0.85em;
+  border-left: 1px solid var(--global-dark-border-color);
+  color: var(--global-text-color);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.site-stats:not([hidden]) {
+  display: inline-block;
+}
+
 .author__avatar img {
   width: 175px;
   aspect-ratio: 1;
