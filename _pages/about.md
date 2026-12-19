@@ -69,3 +69,15 @@ My research focuses on **wearable sensing, intelligent motion understanding, and
     </tbody>
   </table>
 </div>
+
+## Academic Service
+
+### Youth Editorial Board Member
+
+- [*Science & Technology Review*](https://castjournals.cast.org.cn/joweb/kjdb/CN/home){:target="_blank" rel="noopener noreferrer"} <span lang="zh-CN">（《科技导报》青年编委）</span>
+
+### Journal Reviewer
+
+- [*Frontiers in Neuroscience*](https://www.frontiersin.org/journals/neuroscience){:target="_blank" rel="noopener noreferrer"}
+- [*Frontiers in Rehabilitation Sciences*](https://www.frontiersin.org/journals/rehabilitation-sciences){:target="_blank" rel="noopener noreferrer"}
+- [*Frontiers in Human Neuroscience*](https://www.frontiersin.org/journals/human-neuroscience){:target="_blank" rel="noopener noreferrer"}
