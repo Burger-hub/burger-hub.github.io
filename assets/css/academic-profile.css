@@ -130,7 +130,24 @@
 }
 
 .site-stats:not([hidden]) {
-  display: inline-block;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+.site-stats .fa-solid {
+  font-size: 0.9em;
+  margin-right: 0.15em;
+}
+
+@media (max-width: 600px) {
+  .site-stats:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0.4em 0 0;
+    padding: 0;
+    border: 0;
+  }
 }
 
 .author__avatar img {

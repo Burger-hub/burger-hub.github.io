@@ -24,9 +24,9 @@
   Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a>
   {% if jekyll.environment == "production" %}
   <span class="site-stats" hidden>
-    <span title="Total page views across this site">PV <strong id="site-pv"></strong></span>
+    <span title="Total page views across this site"><i class="fa-solid fa-eye" aria-hidden="true"></i> Page Views <strong id="site-pv"></strong></span>
     <span aria-hidden="true"> · </span>
-    <span title="Cumulative visitors across this site, counted once per day">UV <strong id="site-uv"></strong></span>
+    <span title="Cumulative visitors across this site, counted once per day"><i class="fa-solid fa-user" aria-hidden="true"></i> Visitors <strong id="site-uv"></strong></span>
   </span>
   <script defer src="{{ '/assets/js/site-stats.js' | relative_url }}"></script>
   {% endif %}
