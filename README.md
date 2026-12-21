@@ -15,6 +15,7 @@ make changes, then choose **Commit changes** on the master branch.
 | Honors and optional certificate links | `_data/honors.yml` |
 | Navigation links | `_data/navigation.yml` |
 | Publication entries and selection | `_data/publications.yml` |
+| Granted patents and certificate PDFs | `_data/patents.yml`, `files/patents/` |
 | Photos and figures | `images/` |
 | CV and paper PDFs | `files/` |
 

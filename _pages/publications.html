@@ -11,6 +11,7 @@ author_profile: true
 <nav class="publication-section-nav" aria-label="Publication sections">
   <a href="#selected-publications">Selected Publications</a>
   <a href="#all-publications">All Publications</a>
+  <a href="#patents">Patents</a>
 </nav>
 
 <p class="publication-author-legend"><sup>#</sup> Co-first authors. <sup>*</sup> Corresponding authors.</p>
@@ -69,4 +70,23 @@ author_profile: true
   </ol>
   {% endfor %}
 
+</section>
+
+<section id="patents" class="publication-section" aria-labelledby="patents-heading">
+  <h2 id="patents-heading" class="publication-section-title">Patents</h2>
+  <ol class="publication-citations" reversed>
+    {% for patent in site.data.patents %}
+    <li class="publication-citation">
+      <span class="citation-number" aria-hidden="true">[{{ forloop.rindex }}]</span>
+      <div class="citation-body">
+        <div class="patent-inventors">{% include publication-authors.html paper=patent %}.</div>
+        <strong>{{ patent.title | escape }}.</strong>
+        <div lang="zh-CN">{{ patent.title_zh | escape }}</div>
+        <div><em>Chinese Invention Patent</em>, {{ patent.number | escape }}. Granted <time datetime="{{ patent.granted }}">{{ patent.granted | date: "%b. %-d, %Y" }}</time>.</div>
+        [<a href="{{ patent.url | escape }}" target="_blank" rel="noopener noreferrer">Patent</a>]
+        {% if patent.certificate %}[<a href="{{ patent.certificate | relative_url | escape }}" target="_blank" rel="noopener noreferrer">Certificate</a>]{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
 </section>
